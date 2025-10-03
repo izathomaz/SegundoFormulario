@@ -1,0 +1,17 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #2E0249;
+    color: #ffff;
+    display: flex;
+    padding: 30px;
+
+    section{
+        display: flex;
+        justify-content: space-between;
+    }
+    
+}
